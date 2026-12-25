@@ -5554,5 +5554,49 @@
       "https://www.hdlife.com.tw/HotNews/Messages/284"
     ],
     "evidence": "開幕日 2019-03（官方公告或新聞）"
+  },
+  {
+    "brand": "IKEA",
+    "store_name": "IKEA 台南店",
+    "date": "2026-12-01",
+    "year": 2026,
+    "confidence": "confirmed",
+    "sources": [
+      "https://www.ctee.com.tw/news/20261206700011-430503"
+    ],
+    "evidence": "南紡購物中心 A2館 B1，約 400 坪"
+  },
+  {
+    "brand": "宜得利",
+    "store_name": "宜得利 DECO HOME桃園統領店",
+    "date": "2026-11-06",
+    "year": 2026,
+    "confidence": "confirmed",
+    "sources": [
+      "https://www.nitori.com.tw/news"
+    ],
+    "evidence": "官方公告 11/06 開幕；已列入官方門市查詢"
+  },
+  {
+    "brand": "宜得利",
+    "store_name": "宜得利 ISS萬家福樹林店",
+    "date": "2026-10",
+    "year": 2026,
+    "confidence": "confirmed",
+    "sources": [
+      "https://www.nitori.com.tw/about/history"
+    ],
+    "evidence": "ISS 店中店；宜得利官網沿革記載 2026 年 10 月開幕（僅年月），門市查詢頁未列；2026-10-31 凍結時漏收"
+  },
+  {
+    "brand": "無印良品",
+    "store_name": "無印良品 光華時尚廣場門市",
+    "date": "2026-11-19",
+    "year": 2026,
+    "confidence": "confirmed",
+    "sources": [
+      "https://www.muji.tw/muji-journal/news/news/261120.html"
+    ],
+    "evidence": "官方新聞：2026-11-19 開幕，全台第 77 店"
   }
 ]
